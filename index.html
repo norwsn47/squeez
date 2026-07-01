@@ -496,7 +496,11 @@
 
   @media (max-width:600px){
     .hero{ padding:32px 0 48px; }
-    .hero-art svg{ max-width:150px; }
+    .hero-copy{ display:contents; }
+    .hero-headline{ order:-2; }
+    .hero-art{ order:-1; }
+    .hero-details{ order:0; }
+    .hero-art svg{ max-width:280px; }
   }
 
   a:focus-visible, button:focus-visible{
@@ -526,15 +530,19 @@
 
 <section class="hero">
   <div class="wrap hero-inner">
-    <div>
-      <div class="eyebrow">Sexual wellness, without the whisper</div>
-      <h1>Your body is still worth <em>showing up</em> for.</h1>
-      <p class="lede">Squeez is an intimate moisturiser made with good, pure ingredients for the dryness and discomfort that comes with menopause - because comfort down there isn't a luxury, it's part of your health.</p>
-      <div class="hero-cta-row">
-        <a href="#interest" class="btn btn-primary">Coming soon</a>
-        <a href="#story" class="btn btn-ghost">Our story</a>
+    <div class="hero-copy">
+      <div class="hero-headline">
+        <div class="eyebrow">Sexual wellness, without the whisper</div>
+        <h1>Your body is still worth <em>showing up</em> for.</h1>
       </div>
-      <p class="trust-line">Dermatologically tested · pH-balanced · No fragrance, no fuss</p>
+      <div class="hero-details">
+        <p class="lede">Squeez is an intimate moisturiser made with good, pure ingredients for the dryness and discomfort that comes with menopause - because comfort down there isn't a luxury, it's part of your health.</p>
+        <div class="hero-cta-row">
+          <a href="#interest" class="btn btn-primary">Coming soon</a>
+          <a href="#story" class="btn btn-ghost">Our story</a>
+        </div>
+        <p class="trust-line">Dermatologically tested · pH-balanced · No fragrance, no fuss</p>
+      </div>
     </div>
     <div class="hero-art">
       <svg viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
